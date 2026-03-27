@@ -52,4 +52,65 @@ Perfect for small chicken grills, fries spots, burger joints, and other fast foo
 7. Deploy to Netlify (drag & drop the folder)
 
 ## 📂 Project Structure
+food-order-template/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js          ← Main logic: menu, cart, order ID, WhatsApp
+├── images/                ← Food photos go here
+└── README.md
+text## 🧪 How to Run Locally
 
+1. Download or clone this repository
+2. Open the project folder
+3. Double-click `index.html` or open it with Live Server (VS Code extension recommended)
+4. No installation required!
+
+## 🎯 Future Improvements (Roadmap)
+
+- Add search and category filters
+- Item customization (e.g., extra cheese, no onions)
+- Simple admin panel for the restaurant
+- M-Pesa payment integration
+- Order status updates via WhatsApp
+
+## 📝 About This Project
+
+This project was built from scratch while learning web development. It solves a real problem for small fast food businesses in Kenya — reducing manual phone/WhatsApp orders and saving time.
+
+Coded on a bed with basic knowledge. Now ready to be customized and sold to restaurants.
+
+---
+
+**Made with ❤️ in Murang'a, Kenya**
+
+Feel free to use, modify, or improve it!
+
+If you find this useful, give the repo a ⭐
+
+## 📜 License & Usage Rights
+
+**This project is NOT open source.**
+
+Copyright (c) 2026 Chrispin Motanya (chrismotanya76-max)
+
+This software is proprietary and developed for commercial sale. 
+
+### What You Can Do:
+- View the code for evaluation purposes
+- Test it locally for personal learning
+
+### What You Cannot Do:
+- Use it in any commercial project
+- Modify and redistribute it
+- Sell it or offer it to others
+- Deploy it for any business without purchasing a license
+
+This system is built to be **sold and customized** for individual fast food restaurants in Kenya.
+
+If you are interested in purchasing a customized version for your restaurant, feel free to reach out.
+
+---
+
+**All Rights Reserved** — Unauthorized copying or commercial use is prohibited.
